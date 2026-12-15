@@ -1,0 +1,19 @@
+﻿Звук для лабораторной работы №4
+
+Flight School и Hunted — композиции из Battlefield 1. В локальный проект включены MP3-файлы, предоставленные пользователем.
+Flight School играет до финального босса. Hunted звучит в бою с дирижаблем.
+
+Мотор — EAA Ford TriMotor NC8407, Alexf.
+https://commons.wikimedia.org/wiki/File:EAA_Ford_TriMotor_NC8407.ogg
+Запись винтового самолёта. Обрезка, фильтрация и зацикливание. Адаптированный Engine.wav распространяется по CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Взрыв и залп ПВО — Canon firing mvi 3662, Rama.
+https://commons.wikimedia.org/wiki/File:Canon_firing_mvi_3662.ogv
+Звук выделен из записи, обрезан, отфильтрован. Адаптированные Explosion.wav и Flak.wav распространяются по CC BY-SA 2.0 FR.
+https://creativecommons.org/licenses/by-sa/2.0/fr/
+
+Выстрел и звук подбора — 50 cal shot.wav, ajhartman42295.
+https://freesound.org/people/ajhartman42295/sounds/668071/
+Запись выстрела и звон гильзы, использованный для подбора. Обрезка, фильтрация, нормализация. CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/

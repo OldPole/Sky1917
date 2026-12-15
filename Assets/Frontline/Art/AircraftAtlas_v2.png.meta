@@ -1,0 +1,2056 @@
+fileFormatVersion: 2
+guid: 94c975e29594ae04bb90f49445970662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1068219203326305686
+    second: AircraftAtlas_v2_0
+  - first:
+      213: -742718102876434920
+    second: AircraftAtlas_v2_1
+  - first:
+      213: -5136907828938103585
+    second: AircraftAtlas_v2_2
+  - first:
+      213: 4314049283242395529
+    second: AircraftAtlas_v2_3
+  - first:
+      213: -3894802478873740811
+    second: AircraftAtlas_v2_4
+  - first:
+      213: -6120754459083403719
+    second: AircraftAtlas_v2_5
+  - first:
+      213: -7920378232543486220
+    second: AircraftAtlas_v2_6
+  - first:
+      213: 7998264687213238218
+    second: AircraftAtlas_v2_7
+  - first:
+      213: -7907782094006467019
+    second: AircraftAtlas_v2_8
+  - first:
+      213: -2180606674916136452
+    second: AircraftAtlas_v2_9
+  - first:
+      213: 627035947293409860
+    second: AircraftAtlas_v2_10
+  - first:
+      213: -4240073425057373421
+    second: AircraftAtlas_v2_11
+  - first:
+      213: 6281039202288223292
+    second: AircraftAtlas_v2_12
+  - first:
+      213: -8495162635124289956
+    second: AircraftAtlas_v2_13
+  - first:
+      213: 5721150931481848998
+    second: AircraftAtlas_v2_14
+  - first:
+      213: -534062313890097379
+    second: AircraftAtlas_v2_15
+  - first:
+      213: 5090972155037780284
+    second: AircraftAtlas_v2_16
+  - first:
+      213: 2940875166312014782
+    second: AircraftAtlas_v2_17
+  - first:
+      213: 2354980581863045929
+    second: AircraftAtlas_v2_18
+  - first:
+      213: 8632583562665096641
+    second: AircraftAtlas_v2_19
+  - first:
+      213: -3761708448412467195
+    second: AircraftAtlas_v2_20
+  - first:
+      213: -131851793139285120
+    second: AircraftAtlas_v2_21
+  - first:
+      213: 4604203962435190530
+    second: AircraftAtlas_v2_22
+  - first:
+      213: -4831128121294914569
+    second: AircraftAtlas_v2_23
+  - first:
+      213: 3658066723039726825
+    second: AircraftAtlas_v2_24
+  - first:
+      213: -1338603605105329698
+    second: AircraftAtlas_v2_25
+  - first:
+      213: 1375320554157767464
+    second: AircraftAtlas_v2_26
+  - first:
+      213: -3950796858288097193
+    second: AircraftAtlas_v2_27
+  - first:
+      213: 8424981109422256326
+    second: AircraftAtlas_v2_28
+  - first:
+      213: -4442858291321241799
+    second: AircraftAtlas_v2_29
+  - first:
+      213: 4138346806328307707
+    second: AircraftAtlas_v2_30
+  - first:
+      213: 4260767281214905727
+    second: AircraftAtlas_v2_31
+  - first:
+      213: 4411064728749400310
+    second: AircraftAtlas_v2_32
+  - first:
+      213: -8496312593847190727
+    second: AircraftAtlas_v2_33
+  - first:
+      213: -8423539254097211808
+    second: AircraftAtlas_v2_34
+  - first:
+      213: 243090048947344052
+    second: AircraftAtlas_v2_35
+  - first:
+      213: -262233356594162774
+    second: AircraftAtlas_v2_36
+  - first:
+      213: -8902621715175262090
+    second: AircraftAtlas_v2_37
+  - first:
+      213: 8783819484587652165
+    second: AircraftAtlas_v2_38
+  - first:
+      213: -5547542273613743645
+    second: AircraftAtlas_v2_39
+  - first:
+      213: 2216340683798957793
+    second: AircraftAtlas_v2_40
+  - first:
+      213: 3983179348508136562
+    second: AircraftAtlas_v2_41
+  - first:
+      213: 1620892970556327249
+    second: AircraftAtlas_v2_42
+  - first:
+      213: 6351175031711541465
+    second: AircraftAtlas_v2_43
+  - first:
+      213: 3939433452184179449
+    second: AircraftAtlas_v2_44
+  - first:
+      213: -4858463897096726855
+    second: AircraftAtlas_v2_45
+  - first:
+      213: -6592551050713777569
+    second: AircraftAtlas_v2_46
+  - first:
+      213: 2235039053889084658
+    second: AircraftAtlas_v2_47
+  - first:
+      213: 618588395825973056
+    second: AircraftAtlas_v2_48
+  - first:
+      213: 7852310341456095278
+    second: AircraftAtlas_v2_49
+  - first:
+      213: 6470355780924706814
+    second: AircraftAtlas_v2_50
+  - first:
+      213: -8134066475585533407
+    second: AircraftAtlas_v2_51
+  - first:
+      213: 4956430072541389694
+    second: AircraftAtlas_v2_52
+  - first:
+      213: -8040734530460569381
+    second: AircraftAtlas_v2_53
+  - first:
+      213: -7163887703576888922
+    second: AircraftAtlas_v2_54
+  - first:
+      213: 8239676584322063371
+    second: AircraftAtlas_v2_55
+  - first:
+      213: 2854784464405449422
+    second: AircraftAtlas_v2_56
+  - first:
+      213: -6706561407297477253
+    second: AircraftAtlas_v2_57
+  - first:
+      213: -7125595145537321319
+    second: AircraftAtlas_v2_58
+  - first:
+      213: 8112689488276854130
+    second: AircraftAtlas_v2_59
+  - first:
+      213: -8592768994968156642
+    second: AircraftAtlas_v2_60
+  - first:
+      213: 9213587427046817880
+    second: AircraftAtlas_v2_61
+  - first:
+      213: 7456071350717875177
+    second: AircraftAtlas_v2_62
+  - first:
+      213: 1020024094250899956
+    second: AircraftAtlas_v2_63
+  - first:
+      213: 5684029364144195719
+    second: AircraftAtlas_v2_64
+  - first:
+      213: 2117364559903716303
+    second: AircraftAtlas_v2_65
+  - first:
+      213: -2998744283838475647
+    second: AircraftAtlas_v2_66
+  - first:
+      213: -604311095014138667
+    second: AircraftAtlas_v2_67
+  - first:
+      213: -6669358382440992529
+    second: AircraftAtlas_v2_68
+  - first:
+      213: 3421616886687865262
+    second: AircraftAtlas_v2_69
+  - first:
+      213: 808533593346595740
+    second: AircraftAtlas_v2_70
+  - first:
+      213: -6770920838932739023
+    second: AircraftAtlas_v2_71
+  - first:
+      213: 9155861238823575642
+    second: AircraftAtlas_v2_72
+  - first:
+      213: 271813067335222365
+    second: AircraftAtlas_v2_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 568
+        width: 815
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a1c735b4cec21f0800000000000000
+      internalID: -1068219203326305686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_1
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 941
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e4ccd02d551b5f0800000000000000
+      internalID: -742718102876434920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_2
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 987
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4a83ccb8906b8b0800000000000000
+      internalID: -5136907828938103585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_3
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 887
+        width: 19
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987013f57f49edb30800000000000000
+      internalID: 4314049283242395529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_4
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 986
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f97b60f7c1e2f9c0800000000000000
+      internalID: -3894802478873740811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_5
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 958
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e02f4af36be0ba0800000000000000
+      internalID: -6120754459083403719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_6
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 957
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe528226f9251290800000000000000
+      internalID: -7920378232543486220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_7
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 945
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac755ec3b5b8ffe60800000000000000
+      internalID: 7998264687213238218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_8
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 983
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536cc8d251ae14290800000000000000
+      internalID: -7907782094006467019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_9
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1001
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf927c258cdecb1e0800000000000000
+      internalID: -2180606674916136452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_10
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 958
+        width: 47
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44203d33fdda3b800800000000000000
+      internalID: 627035947293409860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_11
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 947
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313a1ed4fab3825c0800000000000000
+      internalID: -4240073425057373421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_12
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 915
+        width: 163
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3441b840ebba2750800000000000000
+      internalID: 6281039202288223292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_13
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 989
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ece38b79e1b1a80800000000000000
+      internalID: -8495162635124289956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_14
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 938
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acee51d57c956f40800000000000000
+      internalID: 5721150931481848998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_15
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 943
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1758a4b721a698f0800000000000000
+      internalID: -534062313890097379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_16
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 553
+        width: 682
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c398e6ea334c6a640800000000000000
+      internalID: 5090972155037780284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_17
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 980
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3abc0e16610d820800000000000000
+      internalID: 2940875166312014782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_18
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 870
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bb3eaac529ea020800000000000000
+      internalID: 2354980581863045929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_19
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 913
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5778a43091dc770800000000000000
+      internalID: 8632583562665096641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 920
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5000ac7b81abbcbc0800000000000000
+      internalID: -3761708448412467195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_21
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 850
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0834fe22e719b2ef0800000000000000
+      internalID: -131851793139285120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 910
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f35661c1b65ef30800000000000000
+      internalID: 4604203962435190530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_23
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 903
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbf0d1f19264fcb0800000000000000
+      internalID: -4831128121294914569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_24
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 919
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecc577ad4014c230800000000000000
+      internalID: 3658066723039726825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_25
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 895
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9b3a60d135c6de0800000000000000
+      internalID: -1338603605105329698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_26
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 892
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bfddad1ce161310800000000000000
+      internalID: 1375320554157767464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_27
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 675
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758320a8033fb29c0800000000000000
+      internalID: -3950796858288097193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_28
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 585
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c07d7a7eab8be470800000000000000
+      internalID: 8424981109422256326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_29
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 609
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ff56e5cebc752c0800000000000000
+      internalID: -4442858291321241799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 787
+        height: 590
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff22949e7c5e6930800000000000000
+      internalID: 4138346806328307707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_31
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 559
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ddb6b8449412b30800000000000000
+      internalID: 4260767281214905727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_32
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 569
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0ec5effff373d30800000000000000
+      internalID: 4411064728749400310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 563
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b7f0716b8071a80800000000000000
+      internalID: -8496312593847190727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_34
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 577
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e0aff9da3991b80800000000000000
+      internalID: -8423539254097211808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_35
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 559
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b250ff8c11af5300800000000000000
+      internalID: 243090048947344052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_36
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 583
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa352fbc62c5c5cf0800000000000000
+      internalID: -262233356594162774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_37
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 561
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678bc49d7b8837480800000000000000
+      internalID: -8902621715175262090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_38
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 565
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5447006584566e970800000000000000
+      internalID: 8783819484587652165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_39
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 567
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e93accb1bb2303b0800000000000000
+      internalID: -5547542273613743645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_40
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 549
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee4517fb1602ce10800000000000000
+      internalID: 2216340683798957793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_41
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 549
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274df708388174730800000000000000
+      internalID: 3983179348508136562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_42
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 559
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15500f0a1919e7610800000000000000
+      internalID: 1620892970556327249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_43
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 557
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d82f779a08e32850800000000000000
+      internalID: 6351175031711541465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_44
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 0
+        width: 750
+        height: 556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f29abd4addaba630800000000000000
+      internalID: 3939433452184179449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_45
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 532
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b65d7ba3d4439cb0800000000000000
+      internalID: -4858463897096726855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_46
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 511
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ab39a8fbd8284a0800000000000000
+      internalID: -6592551050713777569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_47
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 449
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc1f228d24740f10800000000000000
+      internalID: 2235039053889084658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_48
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 483
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047c26b5edaa59800800000000000000
+      internalID: 618588395825973056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_49
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 447
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28ed98f6a209fc60800000000000000
+      internalID: 7852310341456095278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_50
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 389
+        width: 57
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff89642d425bc950800000000000000
+      internalID: 6470355780924706814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_51
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 449
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a8f47f2adfd1f80800000000000000
+      internalID: -8134066475585533407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_52
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 399
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73a4e304e6c8c440800000000000000
+      internalID: 4956430072541389694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_53
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 371
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd03ea2db82996090800000000000000
+      internalID: -8040734530460569381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_54
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 81
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b289e612c49c90800000000000000
+      internalID: -7163887703576888922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_55
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 71
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cde90a236395270800000000000000
+      internalID: 8239676584322063371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_56
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 53
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecac037585b3e9720800000000000000
+      internalID: 2854784464405449422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_57
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 65
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75a0b5dee18de2a0800000000000000
+      internalID: -6706561407297477253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_58
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 63
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9960009d7fccc1d90800000000000000
+      internalID: -7125595145537321319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_59
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 63
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27599c15b10169070800000000000000
+      internalID: 8112689488276854130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_60
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 47
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16cee1202a50c880800000000000000
+      internalID: -8592768994968156642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_61
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 55
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850812003fc3ddf70800000000000000
+      internalID: 9213587427046817880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_62
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 69
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e38187b369497760800000000000000
+      internalID: 7456071350717875177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_63
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 61
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f91a28628ad72e00800000000000000
+      internalID: 1020024094250899956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_64
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 53
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78844b6679ab1ee40800000000000000
+      internalID: 5684029364144195719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_65
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 39
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3ff0559d3626d10800000000000000
+      internalID: 2117364559903716303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_66
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182139d36f15266d0800000000000000
+      internalID: -2998744283838475647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_67
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 47
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcdad7c24e0d97f0800000000000000
+      internalID: -604311095014138667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_68
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 37
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0b4de03eda173a0800000000000000
+      internalID: -6669358382440992529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_69
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 33
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea912801e660c7f20800000000000000
+      internalID: 3421616886687865262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_70
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 33
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bd464f40d783b00800000000000000
+      internalID: 808533593346595740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_71
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 25
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ccf11fe5bd802a0800000000000000
+      internalID: -6770920838932739023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_72
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 0
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50e8d07947201f70800000000000000
+      internalID: 9155861238823575642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AircraftAtlas_v2_73
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 0
+        width: 65
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5443db6b8ca5c300800000000000000
+      internalID: 271813067335222365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AircraftAtlas_v2_0: -1068219203326305686
+      AircraftAtlas_v2_1: -742718102876434920
+      AircraftAtlas_v2_10: 627035947293409860
+      AircraftAtlas_v2_11: -4240073425057373421
+      AircraftAtlas_v2_12: 6281039202288223292
+      AircraftAtlas_v2_13: -8495162635124289956
+      AircraftAtlas_v2_14: 5721150931481848998
+      AircraftAtlas_v2_15: -534062313890097379
+      AircraftAtlas_v2_16: 5090972155037780284
+      AircraftAtlas_v2_17: 2940875166312014782
+      AircraftAtlas_v2_18: 2354980581863045929
+      AircraftAtlas_v2_19: 8632583562665096641
+      AircraftAtlas_v2_2: -5136907828938103585
+      AircraftAtlas_v2_20: -3761708448412467195
+      AircraftAtlas_v2_21: -131851793139285120
+      AircraftAtlas_v2_22: 4604203962435190530
+      AircraftAtlas_v2_23: -4831128121294914569
+      AircraftAtlas_v2_24: 3658066723039726825
+      AircraftAtlas_v2_25: -1338603605105329698
+      AircraftAtlas_v2_26: 1375320554157767464
+      AircraftAtlas_v2_27: -3950796858288097193
+      AircraftAtlas_v2_28: 8424981109422256326
+      AircraftAtlas_v2_29: -4442858291321241799
+      AircraftAtlas_v2_3: 4314049283242395529
+      AircraftAtlas_v2_30: 4138346806328307707
+      AircraftAtlas_v2_31: 4260767281214905727
+      AircraftAtlas_v2_32: 4411064728749400310
+      AircraftAtlas_v2_33: -8496312593847190727
+      AircraftAtlas_v2_34: -8423539254097211808
+      AircraftAtlas_v2_35: 243090048947344052
+      AircraftAtlas_v2_36: -262233356594162774
+      AircraftAtlas_v2_37: -8902621715175262090
+      AircraftAtlas_v2_38: 8783819484587652165
+      AircraftAtlas_v2_39: -5547542273613743645
+      AircraftAtlas_v2_4: -3894802478873740811
+      AircraftAtlas_v2_40: 2216340683798957793
+      AircraftAtlas_v2_41: 3983179348508136562
+      AircraftAtlas_v2_42: 1620892970556327249
+      AircraftAtlas_v2_43: 6351175031711541465
+      AircraftAtlas_v2_44: 3939433452184179449
+      AircraftAtlas_v2_45: -4858463897096726855
+      AircraftAtlas_v2_46: -6592551050713777569
+      AircraftAtlas_v2_47: 2235039053889084658
+      AircraftAtlas_v2_48: 618588395825973056
+      AircraftAtlas_v2_49: 7852310341456095278
+      AircraftAtlas_v2_5: -6120754459083403719
+      AircraftAtlas_v2_50: 6470355780924706814
+      AircraftAtlas_v2_51: -8134066475585533407
+      AircraftAtlas_v2_52: 4956430072541389694
+      AircraftAtlas_v2_53: -8040734530460569381
+      AircraftAtlas_v2_54: -7163887703576888922
+      AircraftAtlas_v2_55: 8239676584322063371
+      AircraftAtlas_v2_56: 2854784464405449422
+      AircraftAtlas_v2_57: -6706561407297477253
+      AircraftAtlas_v2_58: -7125595145537321319
+      AircraftAtlas_v2_59: 8112689488276854130
+      AircraftAtlas_v2_6: -7920378232543486220
+      AircraftAtlas_v2_60: -8592768994968156642
+      AircraftAtlas_v2_61: 9213587427046817880
+      AircraftAtlas_v2_62: 7456071350717875177
+      AircraftAtlas_v2_63: 1020024094250899956
+      AircraftAtlas_v2_64: 5684029364144195719
+      AircraftAtlas_v2_65: 2117364559903716303
+      AircraftAtlas_v2_66: -2998744283838475647
+      AircraftAtlas_v2_67: -604311095014138667
+      AircraftAtlas_v2_68: -6669358382440992529
+      AircraftAtlas_v2_69: 3421616886687865262
+      AircraftAtlas_v2_7: 7998264687213238218
+      AircraftAtlas_v2_70: 808533593346595740
+      AircraftAtlas_v2_71: -6770920838932739023
+      AircraftAtlas_v2_72: 9155861238823575642
+      AircraftAtlas_v2_73: 271813067335222365
+      AircraftAtlas_v2_8: -7907782094006467019
+      AircraftAtlas_v2_9: -2180606674916136452
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

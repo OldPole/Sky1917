@@ -1,0 +1,1276 @@
+fileFormatVersion: 2
+guid: 623d4fec8ae0f2542905608e88e7bc07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5084475981073374507
+    second: Zeppelin_0
+  - first:
+      213: -6922882452912657285
+    second: Zeppelin_1
+  - first:
+      213: 8290838637567839404
+    second: Zeppelin_2
+  - first:
+      213: 8475206605043466413
+    second: Zeppelin_3
+  - first:
+      213: 6671485662727493028
+    second: Zeppelin_4
+  - first:
+      213: -9104101087844701793
+    second: Zeppelin_5
+  - first:
+      213: -579627458226694892
+    second: Zeppelin_6
+  - first:
+      213: 8470736411389258471
+    second: Zeppelin_7
+  - first:
+      213: -7063755683362045468
+    second: Zeppelin_8
+  - first:
+      213: -7234232221165014890
+    second: Zeppelin_9
+  - first:
+      213: 8172030859136451332
+    second: Zeppelin_10
+  - first:
+      213: -6763358959775086663
+    second: Zeppelin_11
+  - first:
+      213: -9137504208961239945
+    second: Zeppelin_12
+  - first:
+      213: 6950669342029852073
+    second: Zeppelin_13
+  - first:
+      213: 1034683058058903275
+    second: Zeppelin_14
+  - first:
+      213: 1000057071550551079
+    second: Zeppelin_15
+  - first:
+      213: 5996884307728904352
+    second: Zeppelin_16
+  - first:
+      213: -2717570540407555959
+    second: Zeppelin_17
+  - first:
+      213: 7853770990886543999
+    second: Zeppelin_18
+  - first:
+      213: 1496274116933329524
+    second: Zeppelin_19
+  - first:
+      213: 3321626495555370864
+    second: Zeppelin_20
+  - first:
+      213: -5890778401519746956
+    second: Zeppelin_21
+  - first:
+      213: 9165494672656726790
+    second: Zeppelin_22
+  - first:
+      213: -6615092953881230984
+    second: Zeppelin_23
+  - first:
+      213: -4992265910203733426
+    second: Zeppelin_24
+  - first:
+      213: -276947776586783457
+    second: Zeppelin_25
+  - first:
+      213: -3478560670291690450
+    second: Zeppelin_26
+  - first:
+      213: -2220107296707333859
+    second: Zeppelin_27
+  - first:
+      213: -4432213811042736710
+    second: Zeppelin_28
+  - first:
+      213: -3523438879007261807
+    second: Zeppelin_29
+  - first:
+      213: -5654620456723317064
+    second: Zeppelin_30
+  - first:
+      213: -8548869456660029332
+    second: Zeppelin_31
+  - first:
+      213: 6193213549727300267
+    second: Zeppelin_32
+  - first:
+      213: 9088037758839503574
+    second: Zeppelin_33
+  - first:
+      213: 973681816051638292
+    second: Zeppelin_34
+  - first:
+      213: -6199199500042781767
+    second: Zeppelin_35
+  - first:
+      213: -7882913873310075291
+    second: Zeppelin_36
+  - first:
+      213: 7133362732378784891
+    second: Zeppelin_37
+  - first:
+      213: -3412037617018376191
+    second: Zeppelin_38
+  - first:
+      213: 6749881799633977720
+    second: Zeppelin_39
+  - first:
+      213: 5064761841846122558
+    second: Zeppelin_40
+  - first:
+      213: -1512014196403847428
+    second: Zeppelin_41
+  - first:
+      213: 5042853382220828790
+    second: Zeppelin_42
+  - first:
+      213: 7586887324599181096
+    second: Zeppelin_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zeppelin_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 1536
+        height: 977
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2ad1fa8005079b0800000000000000
+      internalID: -5084475981073374507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_1
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 806
+        width: 37
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c2b5c861bfcef90800000000000000
+      internalID: -6922882452912657285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_2
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 884
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac805a60d9fe0370800000000000000
+      internalID: 8290838637567839404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_3
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 869
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da009a3f08bfd9570800000000000000
+      internalID: 8475206605043466413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_4
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 864
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5dbfafcd0e59c50800000000000000
+      internalID: 6671485662727493028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_5
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 823
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99e4c3db4cb7a180800000000000000
+      internalID: -9104101087844701793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_6
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 817
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415d552d5efb4f7f0800000000000000
+      internalID: -579627458226694892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_7
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 808
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eae2d2e2e91e8570800000000000000
+      internalID: 8470736411389258471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_8
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 796
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e10f01a1af78fd90800000000000000
+      internalID: -7063755683362045468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_9
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 795
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69036ca9f18da9b90800000000000000
+      internalID: -7234232221165014890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_10
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 791
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403cb54e4c2e86170800000000000000
+      internalID: 8172030859136451332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_11
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 791
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b786222cd8b322a0800000000000000
+      internalID: -6763358959775086663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_12
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 775
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7748a33a550113180800000000000000
+      internalID: -9137504208961239945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_13
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 770
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad23eab0fcb57060800000000000000
+      internalID: 6950669342029852073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_14
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 211
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee37b262ceeb5e00800000000000000
+      internalID: 1034683058058903275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_15
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 193
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72453e8ab9ae0ed00800000000000000
+      internalID: 1000057071550551079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_16
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 199
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0bb494186393350800000000000000
+      internalID: 5996884307728904352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_17
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 151
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988f0f6edff394ad0800000000000000
+      internalID: -2717570540407555959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_18
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 121
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f726f0bea133efc60800000000000000
+      internalID: 7853770990886543999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_19
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 157
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4722c6ab165d3c410800000000000000
+      internalID: 1496274116933329524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_20
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 171
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f7a10f2b9c81e20800000000000000
+      internalID: 3321626495555370864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_21
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 173
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4704fd62140cf3ea0800000000000000
+      internalID: -5890778401519746956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_22
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 151
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b707a08d0623f70800000000000000
+      internalID: 9165494672656726790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_23
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 138
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87148b7b1087234a0800000000000000
+      internalID: -6615092953881230984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_24
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 129
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4aa306da98e7bab0800000000000000
+      internalID: -4992265910203733426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_25
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 129
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15e53be675182cf0800000000000000
+      internalID: -276947776586783457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_26
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 74
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c7e95208ba9bfc0800000000000000
+      internalID: -3478560670291690450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_27
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 113
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11b1802d289031e0800000000000000
+      internalID: -2220107296707333859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_28
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 117
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5a730950d9d72c0800000000000000
+      internalID: -4432213811042736710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_29
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 109
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bb8fce10b3a1fc0800000000000000
+      internalID: -3523438879007261807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_30
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 111
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be795177a0c681b0800000000000000
+      internalID: -5654620456723317064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_31
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 91
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60a794e5805c5980800000000000000
+      internalID: -8548869456660029332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_32
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 107
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baab1a119e6b2f550800000000000000
+      internalID: 6193213549727300267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_33
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 107
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da37f0f0323f1e70800000000000000
+      internalID: 9088037758839503574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_34
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 127
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410e302f376338d00800000000000000
+      internalID: 973681816051638292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_35
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 117
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbbb2446e408f9a0800000000000000
+      internalID: -6199199500042781767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_36
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 115
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566ba5209934a9290800000000000000
+      internalID: -7882913873310075291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_37
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 111
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7482756c9bcef260800000000000000
+      internalID: 7133362732378784891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_38
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 95
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10079557dd106a0d0800000000000000
+      internalID: -3412037617018376191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_39
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 81
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871ce0ffbb56cad50800000000000000
+      internalID: 6749881799633977720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_40
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 79
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f0379f06a94640800000000000000
+      internalID: 5064761841846122558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_41
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 95
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe3000791f340be0800000000000000
+      internalID: -1512014196403847428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_42
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 63
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67056a5de60dbf540800000000000000
+      internalID: 5042853382220828790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zeppelin_43
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 63
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fd5ad13d90a4960800000000000000
+      internalID: 7586887324599181096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zeppelin_0: -5084475981073374507
+      Zeppelin_1: -6922882452912657285
+      Zeppelin_10: 8172030859136451332
+      Zeppelin_11: -6763358959775086663
+      Zeppelin_12: -9137504208961239945
+      Zeppelin_13: 6950669342029852073
+      Zeppelin_14: 1034683058058903275
+      Zeppelin_15: 1000057071550551079
+      Zeppelin_16: 5996884307728904352
+      Zeppelin_17: -2717570540407555959
+      Zeppelin_18: 7853770990886543999
+      Zeppelin_19: 1496274116933329524
+      Zeppelin_2: 8290838637567839404
+      Zeppelin_20: 3321626495555370864
+      Zeppelin_21: -5890778401519746956
+      Zeppelin_22: 9165494672656726790
+      Zeppelin_23: -6615092953881230984
+      Zeppelin_24: -4992265910203733426
+      Zeppelin_25: -276947776586783457
+      Zeppelin_26: -3478560670291690450
+      Zeppelin_27: -2220107296707333859
+      Zeppelin_28: -4432213811042736710
+      Zeppelin_29: -3523438879007261807
+      Zeppelin_3: 8475206605043466413
+      Zeppelin_30: -5654620456723317064
+      Zeppelin_31: -8548869456660029332
+      Zeppelin_32: 6193213549727300267
+      Zeppelin_33: 9088037758839503574
+      Zeppelin_34: 973681816051638292
+      Zeppelin_35: -6199199500042781767
+      Zeppelin_36: -7882913873310075291
+      Zeppelin_37: 7133362732378784891
+      Zeppelin_38: -3412037617018376191
+      Zeppelin_39: 6749881799633977720
+      Zeppelin_4: 6671485662727493028
+      Zeppelin_40: 5064761841846122558
+      Zeppelin_41: -1512014196403847428
+      Zeppelin_42: 5042853382220828790
+      Zeppelin_43: 7586887324599181096
+      Zeppelin_5: -9104101087844701793
+      Zeppelin_6: -579627458226694892
+      Zeppelin_7: 8470736411389258471
+      Zeppelin_8: -7063755683362045468
+      Zeppelin_9: -7234232221165014890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
